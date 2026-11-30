@@ -61,7 +61,14 @@
           <p class="contact-note">体験レッスン・通常レッスンの予約・レンタルは <a href="https://noritap.github.io/rhythmspeaker/">Rhythm Speaker公式サイト</a>へ。</p>
         </div>
         <figure class="contact-hero-portrait">
-          <img src="../assets/images/editorial/contact-pointing-portrait.png" alt="スーツ姿で横を指し示す古庄里好" width="1080" height="1350" fetchpriority="high" decoding="async">
+          <picture>
+            <source type="image/webp"
+                    srcset="../assets/images/editorial/contact-pointing-portrait-480w.webp 480w,
+                            ../assets/images/editorial/contact-pointing-portrait-800w.webp 800w,
+                            ../assets/images/editorial/contact-pointing-portrait-1080w.webp 1080w"
+                    sizes="(max-width: 348px) calc(100vw - 28px), (max-width: 600px) 320px, (max-width: 850px) 370px, 440px">
+            <img src="../assets/images/editorial/contact-pointing-portrait.png" alt="スーツ姿で横を指し示す古庄里好" width="1080" height="1350" fetchpriority="high" decoding="async">
+          </picture>
           <figcaption>NORITAKA FURUSHO / OFFICIAL PORTRAIT</figcaption>
         </figure>
       </div>
