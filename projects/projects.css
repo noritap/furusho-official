@@ -3,6 +3,35 @@
 .projects-v3 .projects-hero{padding:clamp(72px,8vw,118px) 0 clamp(62px,7vw,90px)}
 .projects-v3 .projects-hero h1{max-width:1000px;margin:16px 0 28px;font-family:"Yu Mincho","Hiragino Mincho ProN","Hiragino Mincho Pro",serif;font-size:clamp(3.8rem,8.5vw,8rem);font-weight:500;letter-spacing:-.055em;line-height:.92}
 .projects-v3 .projects-lead{max-width:760px;margin:0;color:#384954;font-size:1.05rem}
+.projects-v3 .projects-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+.projects-v3 .projects-jump a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--p-accent);
+  color: var(--p-ink);
+  font-size: .9rem;
+  font-weight: 700;
+  text-align: center;
+}
+.projects-v3 .projects-jump a:hover,
+.projects-v3 .projects-jump a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 620px) {
+  .projects-v3 .projects-jump {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .projects-v3 .projects-section{padding:clamp(72px,8vw,110px) 0;border-top:1px solid var(--p-line)}
 .projects-v3 .projects-section.alt{background:var(--p-paper2)}
 .projects-v3 .projects-section-head{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);gap:clamp(28px,5vw,76px);align-items:end}
