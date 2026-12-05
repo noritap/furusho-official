@@ -43,14 +43,13 @@
 
 /* HERO */
 .home-v3 .v3-hero {
-  min-height: calc(100svh - 86px);
+  min-height: 0;
   color: #f7edcf;
   display: grid;
-  grid-template-columns: minmax(0, 1.06fr) minmax(340px, .94fr);
-  gap: clamp(42px, 6vw, 92px);
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 1fr);
+  gap: clamp(36px, 6vw, 88px);
   align-items: center;
-  padding-top: clamp(52px, 6vw, 88px);
-  padding-bottom: clamp(60px, 7vw, 100px);
+  padding-block: clamp(42px, 5vw, 74px);
 }
 
 .home-v3 .v3-hero-copy {
@@ -60,7 +59,7 @@
 .home-v3 .v3-name {
   margin: 18px 0 26px;
   font-family: "Yu Mincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", serif;
-  font-size: clamp(4.2rem, 9vw, 8.8rem);
+  font-size: clamp(4rem, 8vw, 7.5rem);
   font-weight: 700;
   letter-spacing: -.07em;
   line-height: .93;
@@ -69,10 +68,10 @@
 .home-v3 .v3-name span {
   display: block;
   margin-top: 20px;
-  font-family: Impact, "Arial Narrow", "Helvetica Neue", sans-serif;
-  font-size: clamp(1.65rem, 4.4vw, 4.75rem);
-  font-weight: 900;
-  letter-spacing: .015em;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(1.05rem, 2.15vw, 2rem);
+  font-weight: 600;
+  letter-spacing: .12em;
   line-height: 1.08;
   text-wrap: balance;
 }
@@ -122,23 +121,30 @@
   text-underline-offset: 4px;
 }
 
-.home-v3 .v3-hero-studio-link {
-  display: inline-block;
-  margin-top: 8px;
-  padding-block: 12px;
+.home-v3 .v3-hero-text-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding-inline: 10px;
   color: #f7edcf;
-  font-size: .875rem;
+  font-weight: 700;
   text-decoration: underline;
   text-underline-offset: .2em;
 }
 
+.home-v3 .v3-hero-credits {
+  margin: 24px 0 0;
+  color: #b3cbca;
+  font-size: .875rem;
+}
+
 .home-v3 .v3-portrait {
-  position: relative;
   margin: 0;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   overflow: hidden;
   border: 0;
-  border-bottom: 4px solid #08b9b9;
+  border-inline-start: 4px solid #08b9b9;
   background: #102a44;
 }
 
@@ -150,22 +156,11 @@
   object-position: 50% 20%;
 }
 
-.home-v3 .v3-portrait figcaption {
-  position: absolute;
-  left: 18px;
-  bottom: 16px;
-  padding: 7px 9px;
-  background: rgba(7, 21, 47, .91);
-  color: #f7edcf;
-  font-size: .62rem;
-  font-weight: 800;
-  letter-spacing: .16em;
-}
-
 /* ROUTE */
-.home-v3 .v3-route {
-  background: #e4efed;
+.home-v3 .v3-section.v3-route {
+  background: #f5f2ea;
   color: #07152f;
+  padding-block: clamp(36px, 5.5vw, 72px);
 }
 
 .home-v3 .v3-route-head,
@@ -196,34 +191,30 @@
 }
 
 .home-v3 .v3-route-list {
-  margin-top: 42px;
-  border-top: 1px solid var(--v3-line);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 42px);
+  margin-top: 26px;
 }
 
 .home-v3 .v3-route-link {
-  min-height: 118px;
-  display: grid;
-  grid-template-columns: 72px minmax(0, 1fr) auto;
-  gap: 22px;
-  align-items: center;
-  border-bottom: 1px solid var(--v3-line);
-}
-
-.home-v3 .v3-route-link .index {
-  color: var(--v3-accent);
-  font-size: .68rem;
-  font-weight: 800;
-  letter-spacing: .16em;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  border-top: 2px solid var(--v3-accent);
+  padding-block: 12px;
 }
 
 .home-v3 .v3-route-link strong {
-  font-size: clamp(1.25rem, 2.4vw, 2rem);
+  font-size: clamp(1.1rem, 1.8vw, 1.45rem);
   font-weight: 600;
 }
 
-.home-v3 .v3-route-link small {
+.home-v3 .v3-route-link span {
   color: var(--v3-muted);
-  font-size: .76rem;
+  font-size: .875rem;
 }
 
 .home-v3 .v3-route-link:hover strong,
@@ -629,9 +620,8 @@
   }
 
   .home-v3 .v3-hero {
-    padding-top: 42px;
-    padding-bottom: 54px;
-    gap: 30px;
+    padding-block: 30px 38px;
+    gap: 22px;
   }
 
   .home-v3 .v3-name {
@@ -647,14 +637,9 @@
     width: 100%;
   }
 
-  .home-v3 .v3-route-link {
-    grid-template-columns: 42px 1fr;
-    gap: 12px;
-    padding: 18px 0;
-  }
-
-  .home-v3 .v3-route-link small {
-    grid-column: 2;
+  .home-v3 .v3-route-list {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
 
   .home-v3 .v3-work-row,
@@ -702,7 +687,7 @@
 }
 
 /* v4.5: a restrained monochrome stage image and stronger editorial hierarchy. */
-.home-v3 .v3-hero .v3-kicker { color: #89dad5; }
+.home-v3 .v3-hero .v3-kicker { color: #89dad5; font-size: .875rem; }
 .home-v3 .v3-hero .v3-role { color: #f7edcf; font-weight: 650; }
 .home-v3 .v3-name { overflow-wrap: anywhere; }
 .home-v3 .v3-hero .v3-button:focus-visible,
@@ -733,7 +718,7 @@
   .home-v3 .v3-about-editorial-photo { order: 1; width: 100%; }
   .home-v3 .v3-about .v3-about-editorial-photo img { height: auto; max-height: 420px; aspect-ratio: 4/3; }
   .home-v3 .v3-statement { min-height: 400px; background-position: 55% 50%; }
-  .home-v3 .v3-name span { font-size: clamp(1.75rem, 7vw, 3rem); line-height: 1.06; }
+  .home-v3 .v3-name span { font-size: clamp(1rem, 4.2vw, 1.5rem); line-height: 1.15; }
 }
 
 /* Signature dance work: intentionally ahead of film/CM related credits. */
@@ -741,9 +726,8 @@
 .home-v3 .v3-signature-photo{display:block;aspect-ratio:16/10;overflow:hidden;background:#102a44}
 .home-v3 .v3-signature-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .home-v3 .v3-signature-copy{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.home-v3 .v3-signature-copy h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(2.3rem,5vw,4.8rem);font-weight:500;color:#f7edcf;line-height:1.12;margin:0}
 .home-v3 .v3-signature-copy p:not(.v3-label){color:#d2dedf;line-height:1.85;margin:0}
 .home-v3 .v3-signature-copy a{display:inline-flex;align-items:center;min-height:44px;padding:8px 0;border-bottom:2px solid #08b9b9;color:#f7edcf;font-weight:800}
 .home-v3 .v3-signature-copy small{color:#bfd0ce;line-height:1.7}
 .home-v3 .v3-signature-copy a:focus-visible,.home-v3 .v3-signature-photo:focus-visible{outline:3px solid #89dad5;outline-offset:3px}
-@media(max-width:760px){.home-v3 .v3-signature-spotlight{grid-template-columns:1fr;gap:26px;margin-bottom:38px}.home-v3 .v3-signature-copy h3{font-size:clamp(2.2rem,9vw,3.5rem)}}
+@media(max-width:760px){.home-v3 .v3-signature-spotlight{grid-template-columns:1fr;gap:26px;margin-bottom:38px}}
