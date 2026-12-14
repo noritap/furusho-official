@@ -163,3 +163,5 @@
 .personal-performances a:focus-visible{outline:3px solid #087478;outline-offset:4px}
 @media(max-width:960px){.personal-performance-hero{grid-template-columns:1fr;gap:22px}.personal-performance-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.personal-video-card{grid-template-columns:minmax(0,.42fr) minmax(0,.58fr);gap:12px}.personal-performances h2{font-size:clamp(2rem,9vw,3.1rem)}}
+
+.media-page-hero .media-more { display: flex; flex-wrap: wrap; gap: 10px; }

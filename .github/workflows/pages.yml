@@ -114,7 +114,7 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           t=Path("/tmp/furusho-home.html").read_text()
-          ids=['class="section-shell v3-hero"','id="about"','class="v3-statement"','class="v3-section v3-route"','id="selected-works"','id="work"','id="projects-preview"','id="contact"']
+          ids=['class="section-shell v3-hero"','class="v3-section v3-route"','id="selected-works"','id="work"','id="about"','class="v3-statement"','id="projects-preview"','id="contact"']
           indices=[t.index(x) for x in ids]
           assert indices==sorted(indices), f"HOME section order drift: {indices}"
           assert "DANCE" not in t or "NORITAKA FURUSHO" in t

@@ -2,16 +2,14 @@
 .contact-title{font-size:clamp(3.4rem,7.6vw,8rem);line-height:.92;letter-spacing:-.055em;margin:18px 0 26px}
 .contact-lead{max-width:760px;font-size:clamp(1.05rem,2vw,1.4rem);color:#384954;margin-bottom:30px}
 .contact-types-section{background:#e4efed}
-.contact-types-heading{display:grid;grid-template-columns:minmax(130px,.28fr) minmax(300px,.72fr) minmax(260px,.6fr);gap:clamp(24px,4vw,58px);align-items:end;margin-bottom:38px}
+.contact-types-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,58px);align-items:end;margin-bottom:38px}
 .contact-types-heading h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(2.2rem,4.2vw,4.2rem);font-weight:500;line-height:1.08;letter-spacing:-.04em;margin:0}
 .contact-types-heading>p:last-child{max-width:520px;margin:0;color:#44575d}
 .contact-request-list{border-top:1px solid #bfd0ce}
-.contact-request-list article{display:grid;grid-template-columns:minmax(150px,.34fr) minmax(0,1fr) minmax(120px,.24fr);gap:clamp(18px,4vw,52px);align-items:center;padding:clamp(24px,3.5vw,42px) 0;border-bottom:1px solid #bfd0ce}
-.contact-request-list article>span{font-size:.66rem;font-weight:800;letter-spacing:.15em;color:#52616b}
+.contact-request-list article{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,.5fr);gap:clamp(18px,4vw,52px);align-items:center;padding:clamp(24px,3.5vw,42px) 0;border-bottom:1px solid #bfd0ce}
 .contact-request-list h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(1.7rem,3vw,2.8rem);font-weight:500;line-height:1.15;margin:0 0 8px}
 .contact-request-list p{max-width:660px;margin:0;color:#44575d}
-.contact-request-list a{justify-self:end;display:inline-flex;align-items:center;min-height:44px;font-size:0;font-weight:800;letter-spacing:.05em;border-bottom:1px solid #52616b}
-.contact-request-list a::after{content:"相談する →";font-size:.78rem}
+.contact-request-list a{justify-self:end;display:inline-flex;align-items:center;min-height:44px;font-size:1rem;font-weight:750;letter-spacing:.05em;border-bottom:1px solid #52616b}
 .contact-request-list a:hover{border-color:var(--ink)}
 .contact-process-grid{display:grid;grid-template-columns:.35fr 1fr;gap:40px}
 .contact-process h2{font-size:clamp(2.5rem,5vw,5rem);line-height:1.04}
