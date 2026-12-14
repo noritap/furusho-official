@@ -21,10 +21,10 @@ const transform = function transform(file,s,data){
  const image=(w)=>`https://img.youtube.com/vi/${w.video}/hqdefault.jpg`;
  const featured=data.works.filter(w=>w.featured);
  if(file==="index.html"){
-   const work=data.services.map((v,i)=>`          <article class="v3-work-row"><span class="index">${String(i+1).padStart(2,"0")}</span><h3>${esc(v.title)}</h3><p>${esc(v.summary)}</p><a href="mailto:furushonoritaka@gmail.com?subject=${encodeURIComponent(v.title+"のご相談｜古庄里好")}" aria-label="${attr(v.title)}についてメールで相談する">メールで相談 →</a></article>`).join("\n");
+   const work=data.services.map(v=>`          <article class="v3-work-row"><h3>${esc(v.title)}</h3><p>${esc(v.summary)}</p><a href="mailto:furushonoritaka@gmail.com?subject=${encodeURIComponent(v.title+"のご相談｜古庄里好")}" aria-label="${attr(v.title)}についてメールで相談する">メールで相談</a></article>`).join("\n");
    replace("HOME_SERVICES",/        <div class="v3-work-list">[\s\S]*?<\/div>(?=\s*<div class="v3-studio-note">)/,`        <div class="v3-work-list">\n${work}\n        </div>`);
    const p=data.projects.filter(x=>x.featured);
-   const projectRows=p.map((v,i)=>`          <a class="v3-project-row" href="${attr(v.home_url||v.url)}"${(v.home_url||v.url).startsWith("http")?' target="_blank" rel="noopener noreferrer"':""}><span class="index">${String(i+1).padStart(2,"0")}</span><strong>${esc(v.title)}</strong><p>${esc(v.summary)}</p><span class="arrow">${esc(v.label)} →</span></a>`).join("\n");
+   const projectRows=p.map(v=>`          <a class="v3-project-row" href="${attr(v.home_url||v.url)}"${(v.home_url||v.url).startsWith("http")?' target="_blank" rel="noopener noreferrer"':""}><strong>${esc(v.title)}</strong><p>${esc(v.summary)}</p><span class="arrow">${esc(v.label)}</span></a>`).join("\n");
    replace("HOME_PROJECTS",/        <div class="v3-project-list">[\s\S]*?<\/div>(?=\s*<\/div>\s*<\/section>)/,`        <div class="v3-project-list">\n${projectRows}\n        </div>`);
    s=s.replace('href="https://rhythmspeaker.stores.jp/" target="_blank" rel="noopener noreferrer">Rhythm Speaker →','href="https://noritap.github.io/rhythmspeaker/" target="_blank" rel="noopener noreferrer">Rhythm Speaker公式サイト →');
    if(!s.includes('assets/css/v4-public.css'))s=s.replace('<link rel="stylesheet" href="assets/css/editorial-photo-library.css">','<link rel="stylesheet" href="assets/css/editorial-photo-library.css">\n  <link rel="stylesheet" href="assets/css/v4-public.css">');
